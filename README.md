@@ -1,10 +1,6 @@
 # Failed and excluded experiments map the synthesis windows of mixed-halide perovskite nanocrystals
 
-Analysis code for the manuscript of the same title (Ye Yang, Yuan Tian). It analyzes all 912 synthesis
-conditions (3,648 wells) of the public self-driving-laboratory dataset of Xu et al.,
-*Nat. Commun.* **16**, 7841 (2025), [doi:10.1038/s41467-025-63209-4](https://doi.org/10.1038/s41467-025-63209-4),
-and draws the figures of the paper.
-
+Analysis code for the manuscript of the same title (Ye Yang, Yuan Tian).
 ## What the code does
 
 1. Extracts the peak emission energy, linewidth and proxy PLQY of every well from the raw emission and
