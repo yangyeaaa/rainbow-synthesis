@@ -1,0 +1,8 @@
+# separate environment for pipeline/botorch/botorch_surrogate.py (Python 3.9), as in the released code
+botorch==0.7.2
+gpytorch==1.9.0
+torch==1.12.1
+numpy==1.22.4
+pandas
+scikit-learn
+scipy
